@@ -496,4 +496,4 @@ keyword,language,topic,topicColor,keywordColor,limitPages,ratioNew,continent,gnd
 'Saipan',fr,Northern Mariana Islands,#e8389d,#e8389d,1,0.099943215780,PACIFIC,16065128-1,7828758,15.212330000000,145.754500000000,P,Northern Mariana Islands,NPO
 'Îles Marshall',fr,Marshall Islands,#e72843,#e72843,2,0.099701570305,PACIFIC,4037700-3,2080185,7.113000000000,171.236000000000,A,Îles Marshall,EPO
 'Saint-Domingue',fr,Dominican Republic,#5be93f,#5be93f,1,0.099352632891,CENTRAL-AMERICA,4118416-6,3492908,18.471860000000,-69.892320000000,P,République dominicaine,CAR
-'George Town',fr,Cayman Islands,#7de940,#7de940,1,0.098245239505,CENTRAL-AMERICA,7543978-5,3580661,19.286600000000,-81.374360000000,P,Cayman Islands,CAR
+'George Town',fr,Cayman Islands,#7de940,#7de940,1,0.083808483579,CENTRAL-AMERICA,7543978-5,3580661,19.286600000000,-81.374360000000,P,Cayman Islands,CAR
